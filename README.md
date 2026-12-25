@@ -52,11 +52,17 @@ Pides un arreglo, apruebas la cotización y un técnico lo resuelve. Serverless 
 </tr>
 </table>
 
+<a href="https://github.com/edison010/maison-olfactive"><img src="./assets/maison.jpg" width="100%" alt="Catálogo de Maison Olfactive" /></a>
+
+**Maison Olfactive** · frontend<br/>
+Tienda de perfumes de autor con diseño editorial: catálogo a pantalla completa, notas de cada fragancia y animaciones al pasar de un perfume a otro.<br/>
+<sub>React · TanStack Start · Tailwind · Framer Motion</sub> &nbsp; [Código](https://github.com/edison010/maison-olfactive)
+
+
 | Proyecto | Qué hace | Con qué |
 | :--- | :--- | :--- |
 | **Yachay Centinela** | 1.er lugar del Track de IA, CompuFest Hackathon 2026 (Yachay Tech), con [Josué Ramírez](https://github.com/JosueRBorja) y [Mateo Yánez](https://github.com/matteoiyan). Pronostica las fallas de la semana siguiente en el Metro de Quito por mantenedor y por equipo, con un LLM local y alertas por Telegram con confirmación por voz. | Python, scikit-learn, Ollama |
 | [CENTINEL](https://github.com/edison010/centinel-base) | Monitoreo para negocios. Un agente en el local recibe eventos de cámaras y sensores, los guarda si se cae el internet y los envía a una nube multiempresa. En desarrollo. | Python, FastAPI, MQTT, PostgreSQL |
-| [Maison Olfactive](https://github.com/edison010/maison-olfactive) | Tienda de perfumes de autor. Trabajo de frontend: diseño editorial, catálogo y animaciones. | React, TanStack Start, Tailwind |
 | [EcoRAEE Cloud](https://github.com/edison010/ecoraee-cloud) | Proyecto integrador de la UIDE: trazabilidad de residuos electrónicos con microservicios en ECS Fargate, RDS y S3 en dos regiones. | AWS, React, Express, SQL Server |
 
 <sub>Los repositorios marcados como código base son versiones públicas reducidas: la arquitectura, el modelo de datos y las piezas centrales, sin credenciales ni datos de clientes.</sub>
