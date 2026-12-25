@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <img src="./assets/header-light.svg" width="100%" alt="Edison Chiguano. Ingeniería de Sistemas en la UIDE. Backend y sistemas en la nube. Quito, Ecuador." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=2" />
+  <img src="./assets/header-light.svg?v=2" width="100%" alt="Edison Chiguano. Ingeniería de Sistemas en la UIDE. Backend y sistemas en la nube. Quito, Ecuador." />
 </picture>
 
 <p>
@@ -16,8 +16,8 @@ Busco una **pasantía de software** en backend o cloud.
 ### Logro
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/logro-dark.svg" />
-  <img src="./assets/logro-light.svg" width="100%" alt="Primer lugar del Track de Inteligencia Artificial, CompuFest Hackathon 2026" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/logro-dark.svg?v=2" />
+  <img src="./assets/logro-light.svg?v=2" width="100%" alt="Primer lugar del Track de Inteligencia Artificial, CompuFest Hackathon 2026" />
 </picture>
 
 Con [Josué Ramírez](https://github.com/JosueRBorja) y [Mateo Yánez](https://github.com/matteoiyan) construimos una plataforma que pronostica las fallas de la semana siguiente en el Metro de Quito, por mantenedor y por equipo. Usa un modelo HistGradientBoosting con pérdida Poisson validado por partición temporal, un LLM local que responde preguntas sobre los informes diarios y alertas por Telegram con confirmación por voz.
@@ -30,8 +30,8 @@ Con [Josué Ramírez](https://github.com/JosueRBorja) y [Mateo Yánez](https://g
 
 <a href="https://github.com/edison010/lavacloud-base">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-lavacloud-dark.svg" />
-  <img src="./assets/p-lavacloud-light.svg" width="100%" alt="LavaCloud" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-lavacloud-dark.svg?v=2" />
+  <img src="./assets/p-lavacloud-light.svg?v=2" width="100%" alt="LavaCloud" />
 </picture>
 </a>
 
@@ -42,8 +42,8 @@ Con [Josué Ramírez](https://github.com/JosueRBorja) y [Mateo Yánez](https://g
 
 <a href="https://github.com/edison010/centinel-base">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-centinel-dark.svg" />
-  <img src="./assets/p-centinel-light.svg" width="100%" alt="CENTINEL" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-centinel-dark.svg?v=2" />
+  <img src="./assets/p-centinel-light.svg?v=2" width="100%" alt="CENTINEL" />
 </picture>
 </a>
 
@@ -56,8 +56,8 @@ Con [Josué Ramírez](https://github.com/JosueRBorja) y [Mateo Yánez](https://g
 
 <a href="https://github.com/edison010/manito-base">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-manito-dark.svg" />
-  <img src="./assets/p-manito-light.svg" width="100%" alt="Manito" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-manito-dark.svg?v=2" />
+  <img src="./assets/p-manito-light.svg?v=2" width="100%" alt="Manito" />
 </picture>
 </a>
 
@@ -68,8 +68,8 @@ Con [Josué Ramírez](https://github.com/JosueRBorja) y [Mateo Yánez](https://g
 
 <a href="https://github.com/edison010/lanecrm-base">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-lanecrm-dark.svg" />
-  <img src="./assets/p-lanecrm-light.svg" width="100%" alt="LaneCRM" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-lanecrm-dark.svg?v=2" />
+  <img src="./assets/p-lanecrm-light.svg?v=2" width="100%" alt="LaneCRM" />
 </picture>
 </a>
 
@@ -82,8 +82,8 @@ Con [Josué Ramírez](https://github.com/JosueRBorja) y [Mateo Yánez](https://g
 
 <a href="https://github.com/edison010/maison-olfactive">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-maison-dark.svg" />
-  <img src="./assets/p-maison-light.svg" width="100%" alt="Maison Olfactive" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-maison-dark.svg?v=2" />
+  <img src="./assets/p-maison-light.svg?v=2" width="100%" alt="Maison Olfactive" />
 </picture>
 </a>
 
@@ -94,8 +94,8 @@ Con [Josué Ramírez](https://github.com/JosueRBorja) y [Mateo Yánez](https://g
 
 <a href="https://github.com/edison010/ecoraee-cloud">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-ecoraee-dark.svg" />
-  <img src="./assets/p-ecoraee-light.svg" width="100%" alt="EcoRAEE Cloud" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/p-ecoraee-dark.svg?v=2" />
+  <img src="./assets/p-ecoraee-light.svg?v=2" width="100%" alt="EcoRAEE Cloud" />
 </picture>
 </a>
 
@@ -109,7 +109,7 @@ Los proyectos marcados como *código base* son versiones públicas reducidas: mu
 
 ### Stack
 
-| | |
+| Área | Herramientas |
 | :--- | :--- |
 | **Cloud** | AWS (ECS Fargate, Lambda, API Gateway, Cognito, RDS, DynamoDB, S3, IAM, WAF), Vercel, Supabase, Render, Cloudflare |
 | **Backend** | Python (FastAPI), Go, Java, Node.js (Express), APIs REST, microservicios |
