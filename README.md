@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=2500&color=2DD4BF&center=true&vCenter=true&width=760&height=70&lines=Hola%2C+soy+Edison+Chiguano;Backend+y+cloud+desde+Quito;Del+modelo+de+datos+al+despliegue" alt="Hola, soy Edison Chiguano. Backend y cloud desde Quito." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=2500&color=2F81F7&center=true&vCenter=true&width=760&height=70&lines=Hola%2C+soy+Edison+Chiguano;Backend+y+cloud+desde+Quito;Del+modelo+de+datos+al+despliegue" alt="Hola, soy Edison Chiguano. Backend y cloud desde Quito." />
 </p>
 
 <p align="center">
