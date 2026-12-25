@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Primer lugar del Track de Inteligencia Artificial, CompuFest Hackathon 2026, Universidad Yachay Tech."><style>
-.k{font:500 12px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;letter-spacing:2px;fill:#59636E}
-.km{font:500 13px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;fill:#59636E}
-.ti{font:400 34px Georgia,'Times New Roman',serif;fill:#1F2328}
-.d{font:400 16px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636E}
-.st{font:500 12px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;letter-spacing:1.5px;fill:#0F766E}
-.big{font:400 64px Georgia,'Times New Roman',serif;fill:#1F2328}
-.lead{font:400 20px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636E}
-.nl{font:500 13px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;fill:#1F2328}
-.ns{font:400 12px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;fill:#59636E}
+.k{font:500 15px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;letter-spacing:2px;fill:#59636E}
+.km{font:500 17px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;fill:#59636E}
+.ti{font:400 44px Georgia,'Times New Roman',serif;fill:#1F2328}
+.d{font:400 21px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636E}
+.st{font:500 14px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;letter-spacing:1.5px;fill:#0F766E}
+.big{font:400 66px Georgia,'Times New Roman',serif;fill:#1F2328}
+.lead{font:400 27px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636E}
+.nl{font:600 20px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;fill:#1F2328}
+.ns{font:400 16px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;fill:#59636E}
 .flow{stroke-dasharray:4 6;animation:f 1.6s linear infinite}
 @keyframes f{to{stroke-dashoffset:-20}}
 .pulse{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.35}}
@@ -16,7 +16,7 @@
 <rect x="0.5" y="0.5" width="1199" height="199" rx="6" fill="#FFFFFF" stroke="#D0D7DE"/>
 <text x="64" y="140" style="font:400 112px Georgia,'Times New Roman',serif;fill:#0F766E">1</text><text x="132" y="84" style="font:400 36px Georgia,'Times New Roman',serif;fill:#0F766E">.er</text>
 <line x1="232" y1="44" x2="232" y2="156" stroke="#D0D7DE"/>
-<text x="268" y="66" class="k">COMPUFEST HACKATHON 2026  ·  UNIVERSIDAD YACHAY TECH  ·  DIC 2026</text>
-<text x="266" y="116" style="font:400 38px Georgia,'Times New Roman',serif;fill:#1F2328">Track de Inteligencia Artificial</text>
-<text x="268" y="152" class="d">Pronóstico semanal de fallas para la Primera Línea del Metro de Quito, en equipo de tres.</text>
+<text x="268" y="66" class="k">COMPUFEST HACKATHON 2026  ·  YACHAY TECH</text>
+<text x="266" y="116" style="font:400 44px Georgia,'Times New Roman',serif;fill:#1F2328">Track de Inteligencia Artificial</text>
+<text x="268" y="154" class="d">Pronóstico de fallas para el Metro de Quito, en equipo de tres.</text>
 </svg>
