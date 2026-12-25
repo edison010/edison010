@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290" role="img" aria-label="LavaCloud: SaaS en la nube para lavanderías">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#101C30"/></linearGradient>
+<linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient>
+<radialGradient id="r" cx="0.95" cy="0.05" r="0.6"><stop offset="0" stop-color="#38BDF8" stop-opacity="0.25"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient></defs>
+<style>.t{font:800 30px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#F1F5F9}.s{font:600 17px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#38BDF8}.d{font:500 15px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#94A3B8}.chip{font:600 13px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#E2E8F0}
+.m{font:800 20px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#38BDF8}.i{animation:b 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.bar{animation:w 3s ease-in-out infinite alternate}@keyframes b{50%{transform:translateY(-4px)}}@keyframes w{from{width:60px}to{width:140px}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect width="600" height="290" rx="16" fill="url(#g)"/><rect width="600" height="290" rx="16" fill="url(#r)"/>
+<rect x="0.5" y="0.5" width="599" height="289" rx="16" fill="none" stroke="#38BDF8" stroke-opacity="0.35"/>
+<g class="i"><rect x="508" y="30" width="58" height="58" rx="14" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.6"/><text x="537" y="66" text-anchor="middle" class="m">LC</text></g>
+<text x="36" y="70" class="t">LavaCloud</text>
+<text x="36" y="102" class="s">SaaS en la nube para lavanderías</text>
+<rect class="bar" x="36" y="118" width="80" height="3" rx="1.5" fill="url(#a)"/>
+<text x="36" y="156" class="d">POS · facturación SRI · multisucursal · modo offline</text><text x="36" y="180" class="d">agente IA</text>
+<rect x="36" y="226" width="55" height="28" rx="14" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.5"/><text x="64" y="245" text-anchor="middle" class="chip">React</text><rect x="101.0" y="226" width="71" height="28" rx="14" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.5"/><text x="137" y="245" text-anchor="middle" class="chip">Node.js</text><rect x="182.39999999999998" y="226" width="80" height="28" rx="14" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.5"/><text x="222" y="245" text-anchor="middle" class="chip">Supabase</text><rect x="272.0" y="226" width="63" height="28" rx="14" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.5"/><text x="304" y="245" text-anchor="middle" class="chip">Vercel</text>
+</svg>

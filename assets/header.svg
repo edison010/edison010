@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Edison Chiguano: Cloud, backend e IA. Quito, Ecuador.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070D1A"/>
+      <stop offset="0.55" stop-color="#0B1E36"/>
+      <stop offset="1" stop-color="#0E3350"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.45">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1E3A5F" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+    <clipPath id="type"><rect x="70" y="228" height="40" width="560">
+      <animate attributeName="width" values="0;560;560;0" keyTimes="0;0.35;0.85;1" dur="4s" repeatCount="indefinite"/>
+    </rect></clipPath>
+  </defs>
+  <style>
+    .name{font:800 58px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#F1F5F9;letter-spacing:-1px}
+    .role{font:600 22px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#94A3B8}
+    .mono{font:600 20px 'JetBrains Mono','Fira Code',Consolas,monospace;fill:#7DD3FC}
+    .tag{font:700 13px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#0B1220;letter-spacing:1.5px}
+    .node{fill:#0B1E36;stroke:#38BDF8;stroke-width:2}
+    .link{stroke:url(#accent);stroke-width:2;fill:none;stroke-dasharray:6 8;animation:flow 2.4s linear infinite}
+    .pulse{animation:pulse 2.8s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+    .l1{animation:fade 12s infinite}.l2{animation:fade 12s infinite 4s;opacity:0}.l3{animation:fade 12s infinite 8s;opacity:0}
+    @keyframes flow{to{stroke-dashoffset:-28}}
+    @keyframes pulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.18)}}
+    @keyframes fade{0%{opacity:1}30%{opacity:1}33.3%{opacity:0}100%{opacity:0}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <rect width="1200" height="330" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="330" rx="18" fill="url(#glow)"/>
+
+  <!-- red de nubes -->
+  <g transform="translate(760,40)">
+    <path class="link" d="M90 70 L230 40 L340 120 L220 200 L90 70 M230 40 L220 200 M340 120 L120 230"/>
+    <g class="pulse"><circle class="node" cx="90" cy="70" r="22"/><text x="90" y="76" text-anchor="middle" class="mono" style="font-size:15px">API</text></g>
+    <g class="pulse" style="animation-delay:.6s"><path class="node" d="M200 52a22 22 0 0 1 21-28 28 28 0 0 1 52 6 18 18 0 0 1-3 36h-62a18 18 0 0 1-8-14z" transform="translate(-20,-4)"/></g>
+    <g class="pulse" style="animation-delay:1.2s"><circle class="node" cx="340" cy="120" r="22"/><text x="340" y="126" text-anchor="middle" class="mono" style="font-size:15px">IA</text></g>
+    <g class="pulse" style="animation-delay:1.8s"><rect class="node" x="196" y="178" width="48" height="44" rx="8"/><path d="M204 192h32M204 200h32M204 208h20" stroke="#2DD4BF" stroke-width="2"/></g>
+    <g class="pulse" style="animation-delay:2.2s"><circle class="node" cx="120" cy="230" r="16"/><text x="120" y="235" text-anchor="middle" class="mono" style="font-size:12px">DB</text></g>
+  </g>
+
+  <rect x="70" y="52" width="196" height="28" rx="14" fill="url(#accent)"/>
+  <text x="168" y="71" text-anchor="middle" class="tag">QUITO · ECUADOR</text>
+  <text x="68" y="146" class="name">Edison Chiguano</text>
+  <text x="70" y="186" class="role">Ingeniería de Sistemas · UIDE · Pasante de Software</text>
+  <rect x="70" y="200" width="120" height="4" rx="2" fill="url(#accent)"/>
+
+  <g clip-path="url(#type)">
+    <text x="70" y="256" class="mono l1">&gt; desplegando apps en la nube</text>
+    <text x="70" y="256" class="mono l2">&gt; backend con Python, Go y Java</text>
+    <text x="70" y="256" class="mono l3">&gt; IA aplicada a problemas reales</text>
+  </g>
+</svg>
