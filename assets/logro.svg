@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="Primer lugar, Track de Inteligencia Artificial, CompuFest Hackathon 2026, Universidad Yachay Tech.">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070B18"/><stop offset="1" stop-color="#101A35"/></linearGradient>
+<linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+<stop offset="0" stop-color="#FBBF24" stop-opacity="0"/><stop offset="0.5" stop-color="#FBBF24" stop-opacity="0.9"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="4s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F59E0B"/><stop offset="0.45" stop-color="#FDE68A"/><stop offset="0.55" stop-color="#FFFBEB"/><stop offset="1" stop-color="#F59E0B"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="3.5s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<style>.k{font:600 17px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;fill:#FBBF24;letter-spacing:2px}.t{font:800 44px 'Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#E8ECF5}.d{font:400 22px 'Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#8D97B5}
+.st{animation:tw 2.4s ease-in-out infinite}.st2{animation:tw 2.4s ease-in-out infinite .8s}.st3{animation:tw 2.4s ease-in-out infinite 1.6s}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect width="1200" height="210" rx="18" fill="url(#bg)"/>
+<text x="56" y="150" style="font:900 120px 'Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:url(#gold)">1</text><text x="128" y="88" style="font:800 40px 'Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:url(#gold)">.er</text>
+<path class="st" d="M200 50 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z" fill="#FBBF24"/>
+<path class="st2" d="M176 150 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3z" fill="#FBBF24"/>
+<path class="st3" d="M36 50 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3z" fill="#FBBF24"/>
+<text x="250" y="70" class="k">COMPUFEST HACKATHON 2026 · YACHAY TECH</text>
+<text x="250" y="124" class="t">Track de Inteligencia Artificial</text>
+<text x="250" y="164" class="d">Pronóstico de fallas para el Metro de Quito, en equipo de tres.</text>
+<rect x="1" y="1" width="1198" height="208" rx="18" fill="none" stroke="url(#sweep)" stroke-width="2"/>
+</svg>
