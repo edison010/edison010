@@ -21,7 +21,7 @@ Ahora mismo busco una pasantía de software.
 | :--- | :--- | :--- |
 | [CENTINEL](https://github.com/edison010/centinel-base) | Monitoreo para negocios. Un agente en el local recibe eventos de cámaras y sensores, los guarda si se cae el internet y los envía a una nube multiempresa. En desarrollo. | Python, FastAPI, MQTT, PostgreSQL |
 | [Manito](https://github.com/edison010/manito-base) | Pides un arreglo, apruebas la cotización y un técnico lo resuelve. Serverless en AWS, con login por teléfono y evidencias en S3. En pausa. [Demo](https://manito-web-cliente.vercel.app) | AWS SAM, Lambda, Cognito, RDS, Next.js |
-| [LaneCRM](https://github.com/edison010/lanecrm-base) | WhatsApp, Instagram y Messenger en una sola bandeja, con embudo de ventas y un agente de IA que responde. [Demo](https://lane-crm.vercel.app) | React, TypeScript, Supabase |
+| [LaneCRM](https://github.com/edison010/lanecrm-base) | WhatsApp, Instagram y Messenger en una sola bandeja, con embudo de ventas y un agente de IA que responde. [Demo](https://lane-crm.vercel.app/login) sin cuenta, con el botón *Probar la demo* | React, TypeScript, Supabase |
 | [Maison Olfactive](https://github.com/edison010/maison-olfactive) | Tienda de perfumes de autor. Trabajo de frontend: diseño editorial, catálogo y animaciones. | React, TanStack Start, Tailwind |
 | [EcoRAEE Cloud](https://github.com/edison010/ecoraee-cloud) | Proyecto integrador de la UIDE: trazabilidad de residuos electrónicos con microservicios en ECS Fargate, RDS y S3 en dos regiones. | AWS, React, Express, SQL Server |
 
