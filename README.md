@@ -27,9 +27,9 @@ Ahora mismo busco una pasantía de software.
 
 Los repositorios de LavaCloud, CENTINEL, Manito y LaneCRM son versiones públicas reducidas del código: la arquitectura, el modelo de datos y las piezas centrales, sin credenciales ni datos de clientes.
 
-### Hackathon
+### Hackathon: Yachay Centinel
 
-**1.er lugar del Track de Inteligencia Artificial, CompuFest Hackathon 2026 (Yachay Tech).** Con [Josué Ramírez](https://github.com/JosueRBorja) y [Mateo Yánez](https://github.com/matteoiyan) hicimos una plataforma que pronostica las fallas de la semana siguiente en el Metro de Quito, por mantenedor y por equipo. Usamos HistGradientBoosting con pérdida Poisson, un LLM local que responde preguntas sobre los informes diarios y alertas por Telegram con confirmación por voz.
+**1.er lugar del Track de Inteligencia Artificial, CompuFest Hackathon 2026 (Yachay Tech).** Yachay Centinel es la plataforma que hicimos con [Josué Ramírez](https://github.com/JosueRBorja) y [Mateo Yánez](https://github.com/matteoiyan): pronostica las fallas de la semana siguiente en el Metro de Quito, por mantenedor y por equipo. Usamos HistGradientBoosting con pérdida Poisson, un LLM local que responde preguntas sobre los informes diarios y alertas por Telegram con confirmación por voz.
 
 ### Stack
 
