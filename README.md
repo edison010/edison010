@@ -192,8 +192,13 @@ En la **Universidad Yachay Tech**, junto a [Josué Ramírez](https://github.com/
 ## Estadísticas
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=edison010&show_icons=true&hide_border=true&bg_color=0B1220&title_color=38BDF8&icon_color=2DD4BF&text_color=CBD5E1&rank_icon=github&locale=es" height="170" alt="Estadísticas de GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=edison010&layout=compact&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1&locale=es&langs_count=8" height="170" alt="Lenguajes más usados" />
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" height="160" alt="Repositorios por lenguaje" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="160" alt="Lenguajes con más commits" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="160" alt="Estadísticas de GitHub" />
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" height="160" alt="Horas en las que más programo" />
 </p>
 
 <p align="center">
