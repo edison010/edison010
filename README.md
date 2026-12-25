@@ -133,13 +133,6 @@ En la **Universidad Yachay Tech**, junto a [Josué Ramírez](https://github.com/
 <img src="https://img.shields.io/badge/AWS-S3_·_EC2_·_DynamoDB-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS-S3 · EC2 · DynamoDB" />
 </p>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/edison010/studio-creator-higg"><img src="./assets/card-studio.svg" width="100%" alt="Studio Creator: estudio de video con IA" /></a>
-<p align="center">
-<a href="https://github.com/edison010/studio-creator-higg"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" /></a>
-<img src="https://img.shields.io/badge/Skill-Claude-EC4899?style=flat-square" alt="Skill-Claude" />
-</p>
-</td>
 </tr>
 </table>
 
