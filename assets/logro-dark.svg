@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Primer lugar del Track de Inteligencia Artificial, CompuFest Hackathon 2026, Universidad Yachay Tech."><style>
+.k{font:500 12px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;letter-spacing:2px;fill:#8B949E}
+.km{font:500 13px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;fill:#8B949E}
+.ti{font:400 34px Georgia,'Times New Roman',serif;fill:#E6EDF3}
+.d{font:400 16px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#8B949E}
+.st{font:500 12px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;letter-spacing:1.5px;fill:#2DD4BF}
+.big{font:400 64px Georgia,'Times New Roman',serif;fill:#E6EDF3}
+.lead{font:400 20px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#8B949E}
+.nl{font:500 13px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;fill:#E6EDF3}
+.ns{font:400 12px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;fill:#8B949E}
+.flow{stroke-dasharray:4 6;animation:f 1.6s linear infinite}
+@keyframes f{to{stroke-dashoffset:-20}}
+.pulse{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.35}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="1199" height="199" rx="6" fill="#0D1117" stroke="#30363D"/>
+<text x="64" y="140" style="font:400 112px Georgia,'Times New Roman',serif;fill:#2DD4BF">1</text><text x="132" y="84" style="font:400 36px Georgia,'Times New Roman',serif;fill:#2DD4BF">.er</text>
+<line x1="232" y1="44" x2="232" y2="156" stroke="#30363D"/>
+<text x="268" y="66" class="k">COMPUFEST HACKATHON 2026  ·  UNIVERSIDAD YACHAY TECH  ·  DIC 2026</text>
+<text x="266" y="116" style="font:400 38px Georgia,'Times New Roman',serif;fill:#E6EDF3">Track de Inteligencia Artificial</text>
+<text x="268" y="152" class="d">Pronóstico semanal de fallas para la Primera Línea del Metro de Quito, en equipo de tres.</text>
+</svg>
