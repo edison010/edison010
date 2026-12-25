@@ -57,7 +57,7 @@ En la **Universidad Yachay Tech**, junto a [Josué Ramírez](https://github.com/
 <img src="./assets/card-metro.svg" width="100%" alt="Metro de Quito: IA predictiva, 1.er lugar CompuFest 2026" />
 <p align="center">
 <a href="#logro-destacado"><img src="https://img.shields.io/badge/Ver_el_logro-F59E0B?style=flat-square" alt="Ver el logro" /></a>
-<img src="https://img.shields.io/badge/Código_del_equipo--privado-334155?style=flat-square" alt="Código del equipo-privado" />
+<img src="https://img.shields.io/badge/Código_del_equipo-privado-334155?style=flat-square" alt="Código del equipo-privado" />
 </p>
 </td>
 </tr>
@@ -66,7 +66,7 @@ En la **Universidad Yachay Tech**, junto a [Josué Ramírez](https://github.com/
 <a href="https://github.com/edison010/centinel-base"><img src="./assets/card-centinel.svg" width="100%" alt="CENTINEL: monitoreo inteligente para negocios" /></a>
 <p align="center">
 <a href="https://github.com/edison010/centinel-base"><img src="https://img.shields.io/badge/Código_base-181717?style=flat-square&logo=github&logoColor=white" alt="Código base" /></a>
-<img src="https://img.shields.io/badge/Estado--en_desarrollo-EF4444?style=flat-square" alt="Estado-en desarrollo" />
+<img src="https://img.shields.io/badge/Estado-en_desarrollo-EF4444?style=flat-square" alt="Estado-en desarrollo" />
 </p>
 </td>
 <td width="50%" valign="top">
@@ -82,7 +82,7 @@ En la **Universidad Yachay Tech**, junto a [Josué Ramírez](https://github.com/
 <a href="https://github.com/edison010/maison-olfactive"><img src="./assets/card-maison.svg" width="100%" alt="Maison Olfactive: tienda inmersiva de perfumes" /></a>
 <p align="center">
 <a href="https://github.com/edison010/maison-olfactive"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" /></a>
-<img src="https://img.shields.io/badge/Frontend--TanStack_Start-C9A96E?style=flat-square" alt="Frontend-TanStack Start" />
+<img src="https://img.shields.io/badge/Frontend-TanStack_Start-C9A96E?style=flat-square" alt="Frontend-TanStack Start" />
 </p>
 </td>
 <td width="50%" valign="top">
@@ -98,14 +98,14 @@ En la **Universidad Yachay Tech**, junto a [Josué Ramírez](https://github.com/
 <a href="https://github.com/edison010/ecoraee-cloud"><img src="./assets/card-ecoraee.svg" width="100%" alt="EcoRAEE Cloud: trazabilidad de residuos electrónicos en AWS" /></a>
 <p align="center">
 <a href="https://github.com/edison010/ecoraee-cloud"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" /></a>
-<img src="https://img.shields.io/badge/Proyecto_integrador--UIDE-22C55E?style=flat-square" alt="Proyecto integrador-UIDE" />
+<img src="https://img.shields.io/badge/Proyecto_integrador-UIDE-22C55E?style=flat-square" alt="Proyecto integrador-UIDE" />
 </p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/edison010/cursos-preparatorios-base"><img src="./assets/card-cursos.svg" width="100%" alt="Cursos Preparatorios UIDE: seguimiento de postulantes" /></a>
 <p align="center">
 <a href="https://github.com/edison010/cursos-preparatorios-base"><img src="https://img.shields.io/badge/Código_base-181717?style=flat-square&logo=github&logoColor=white" alt="Código base" /></a>
-<img src="https://img.shields.io/badge/Next.js--15-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js-15" />
+<img src="https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js-15" />
 </p>
 </td>
 </tr>
@@ -114,14 +114,14 @@ En la **Universidad Yachay Tech**, junto a [Josué Ramírez](https://github.com/
 <a href="https://github.com/edison010/microservicios-ecs"><img src="./assets/card-micro.svg" width="100%" alt="Microservicios en ECS Fargate" /></a>
 <p align="center">
 <a href="https://github.com/edison010/microservicios-ecs"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" /></a>
-<a href="https://github.com/edison010/microservicios-sqlite-docker"><img src="https://img.shields.io/badge/Versión_local--Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Versión local-Docker Compose" /></a>
+<a href="https://github.com/edison010/microservicios-sqlite-docker"><img src="https://img.shields.io/badge/Versión_local-Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Versión local-Docker Compose" /></a>
 </p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/edison010/facturacion-sri-base"><img src="./assets/card-sri.svg" width="100%" alt="Facturación electrónica SRI" /></a>
 <p align="center">
 <a href="https://github.com/edison010/facturacion-sri-base"><img src="https://img.shields.io/badge/Código_base-181717?style=flat-square&logo=github&logoColor=white" alt="Código base" /></a>
-<img src="https://img.shields.io/badge/Ecuador--SRI-14B8A6?style=flat-square" alt="Ecuador-SRI" />
+<img src="https://img.shields.io/badge/Ecuador-SRI-14B8A6?style=flat-square" alt="Ecuador-SRI" />
 </p>
 </td>
 </tr>
@@ -130,14 +130,14 @@ En la **Universidad Yachay Tech**, junto a [Josué Ramírez](https://github.com/
 <a href="https://github.com/edison010/url-shortener"><img src="./assets/card-url.svg" width="100%" alt="Acortador de enlaces en AWS" /></a>
 <p align="center">
 <a href="https://github.com/edison010/url-shortener"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" /></a>
-<img src="https://img.shields.io/badge/AWS--S3_·_EC2_·_DynamoDB-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS-S3 · EC2 · DynamoDB" />
+<img src="https://img.shields.io/badge/AWS-S3_·_EC2_·_DynamoDB-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS-S3 · EC2 · DynamoDB" />
 </p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/edison010/studio-creator-higg"><img src="./assets/card-studio.svg" width="100%" alt="Studio Creator: estudio de video con IA" /></a>
 <p align="center">
 <a href="https://github.com/edison010/studio-creator-higg"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white" alt="Código" /></a>
-<img src="https://img.shields.io/badge/Skill--Claude-EC4899?style=flat-square" alt="Skill-Claude" />
+<img src="https://img.shields.io/badge/Skill-Claude-EC4899?style=flat-square" alt="Skill-Claude" />
 </p>
 </td>
 </tr>
